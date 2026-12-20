@@ -25,6 +25,7 @@
 				app:layout_constraintGuide_percent="0.5"/>
 			<com.kdt.mcgui.LauncherMenuButton
 				android:id="@+id/news_button"
+				android:visibility="gone"
 				style="@style/LauncherMenuButton.Universal"
 				android:layout_width="0dp"
 				android:text="@string/mcl_tab_wiki"
@@ -34,6 +35,7 @@
 				app:layout_constraintEnd_toStartOf="@id/social_divider" />
 			<View
 				android:id="@+id/social_divider"
+				android:visibility="gone"
 				style="@style/LauncherFragment_Divider"
 				android:layout_marginVertical="@dimen/padding_large"
 				app:layout_constraintTop_toTopOf="parent"
@@ -42,6 +44,7 @@
 				app:layout_constraintBottom_toBottomOf="@id/news_button"/>
 			<com.kdt.mcgui.LauncherMenuButton
 				android:id="@+id/social_media_button"
+				android:visibility="gone"
 				style="@style/LauncherMenuButton.Universal"
 				android:layout_width="0dp"
 				android:text="@string/mcl_button_social_media"
