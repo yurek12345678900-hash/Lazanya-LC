@@ -4,10 +4,10 @@
     <color name="control_button_pressed_color">#4D000000</color>
 
     <color name="minebutton_color">#FFD54A</color>
-    <color name="minebutton_secondary">#2a2a2a</color>
-    <color name="background_app">#181818</color>
+    <color name="minebutton_secondary">#FFD54A</color>
+    <color name="background_app">#FF7F00</color>
     <color name="divider">@color/background_overlay</color>
-    <color name="background_overlay">#464646</color>
+    <color name="background_overlay">#FF7F00</color>
     <color name="background_status_bar">#242424</color>
     <color name="background_bottom_bar">#232323</color>
     <color name="icon_outline_color">#FFFFFF</color>
